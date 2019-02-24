@@ -1,5 +1,5 @@
 # UBports Raspberry Pi Focus Group
-Join the discussion on [our forum](https://forums.ubports.com/category/43/ut-for-raspberry-pi) and our [Telegram focus group](https://t.me/UBports_pi).
+Join the discussion on [our forum](https://forums.ubports.com/category/43/ut-for-raspberry-pi) and our [Telegram focus group](https://t.me/UBports_pi). And have a look at the Issue tracker.
 
 ## Contents
 1. [Goals](#goals)
