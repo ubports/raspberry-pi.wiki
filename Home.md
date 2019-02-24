@@ -4,9 +4,8 @@ Join the discussion on [our forum](https://forums.ubports.com/category/43/ut-for
 ## Contents
 1. [Goals](#goals)
 2. [Benfits](#benefits)
-3. [Conceptional Questions](#conceptional-questions)
-4. [FAQ](#faq)
-5. [Team](#team)
+3. [FAQ](#faq)
+4. [Team](#team)
 
 ## Goals
 ### Desktop
