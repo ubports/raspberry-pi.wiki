@@ -3,7 +3,7 @@ Join the discussion on [our forum](https://forums.ubports.com/category/43/ut-for
 
 ## Contents
 1. [Goals](#goals)
-2. [Benfits](#benefits)
+2. [Benefits](#benefits)
 3. [FAQ](#faq)
 4. [Team](#team)
 
